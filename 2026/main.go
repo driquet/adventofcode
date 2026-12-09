@@ -9,6 +9,7 @@ import (
 
 	"github.com/driquet/adventofcode/2026/day01"
 	"github.com/driquet/adventofcode/2026/day02"
+	"github.com/driquet/adventofcode/2026/day03"
 )
 
 type part func(input string) (string, error)
@@ -17,6 +18,7 @@ type part func(input string) (string, error)
 var days = [][2]part{
 	{day01.Part1, day01.Part2},
 	{day02.Part1, day02.Part2},
+	{day03.Part1, day03.Part2},
 }
 
 // Budget: 24 parts in 500ms, so about 20ms per part.
